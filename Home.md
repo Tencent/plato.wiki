@@ -40,27 +40,26 @@ Plato高性能图计算框架的核心是Plato自适应图计算引擎。目前P
 已开源的算法：
 
 - [x] 图特征
-  + [x] [树深度/宽度](./treestat.md)
-  + [x] 图特征打包计算：节点数/边数/密度/节点度分布
-  + [x] N-阶度
-  + [x] HyperANF
+  + [x] [树深度/宽度](https://github.com/Tencent/plato/wiki/treestat)
+  + [x] [N-阶度](https://github.com/Tencent/plato/wiki/nstepdegrees)
+  + [x] [HyperANF](https://github.com/Tencent/plato/wiki/hyperanf)
 - [x] 节点中心性指标
-  + [x] KCore
-  + [x] Pagerank
-  + [x] Closeness
-  + [x] Betweenness
+  + [x] [KCore](https://github.com/Tencent/plato/wiki/kcore)
+  + [x] [Pagerank](https://github.com/Tencent/plato/wiki/pagerank)
+  + [x] [Closeness](https://github.com/Tencent/plato/wiki/closeness)
+  + [x] [Betweenness](https://github.com/Tencent/plato/wiki/betweenness)
 - [x] 连通图 & 社团识别
-  + [x] Connected-Component
-  + [x] LPA
-  + [x] HANP
+  + [x] [Connected-Component](https://github.com/Tencent/plato/wiki/connectedcomponents)
+  + [x] [LPA](https://github.com/Tencent/plato/wiki/lpa)
+  + [x] [HANP](https://github.com/Tencent/plato/wiki/hanp)
 - [x] 图表示学习
-  + [x] Node2Vec-Randomwalk
-  + [x] Metapath-Randomwalk
+  + [x] [Node2Vec-Randomwalk](https://github.com/Tencent/plato/wiki/node2vec-randomwalk)
+  + [x] [Metapath-Randomwalk](https://github.com/Tencent/plato/wiki/metapath-randomwalk)
 - [x] 聚类/分圈算法
-  + [x] FastUnfolding
+  + [x] [FastUnfolding](fastunfolding)
 - [x] 其他图相关算法
   + [x] BFS
-  + [x] 共同类计算
+  + [x] [共同类计算](https://github.com/Tencent/plato/wiki/mutual)
 
 即将开源的算法：
 
