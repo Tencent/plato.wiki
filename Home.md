@@ -40,7 +40,7 @@ Plato高性能图计算框架的核心是Plato自适应图计算引擎。目前P
 已开源的算法：
 
 - [x] 图特征
-  + [x] [树深度/宽度](./treestat.markdown)
+  + [x] [树深度/宽度](./treestat.md)
   + [x] 图特征打包计算：节点数/边数/密度/节点度分布
   + [x] N-阶度
   + [x] HyperANF
