@@ -2,8 +2,6 @@
 
 Common neighbor calculation algorithm, the goal is to find the number of common neighbors of two nodes in the network, and output the neighbor list.
 
-
-
 ## Parameters
 
 | Parameter Name | Description | Comments |
@@ -20,9 +18,9 @@ Common neighbor calculation algorithm, the goal is to find the number of common 
 ### Input Format
 Input files should be formatted as follows:
 
-`<src><sep><dst>`
+`<src>,<dst>`
 
-where `<src>` and `<dst>` are integers of type `uint32_t`, representing the end nodes of an  edge. `<sep>`is the separator, which could be _space_, _comma_, or _tabular_. 
+where `<src>` and `<dst>` are integers of type `uint32_t`, representing the end nodes of an edge.
 Note that  Plato treats every input graph as undirected by default. For a directed graph, please ensure both <A, B> and <B, A> appear in the input file if they exist. Edges that appear more than once will be considered as multiple edges between the same pair of nodes.
 
 Input example (Following numbers are synthetic and are for demonstration purpose only.)：
@@ -31,7 +29,6 @@ Input example (Following numbers are synthetic and are for demonstration purpose
 ...
 1996,973033
 ```
-
 
 ### Output Format
 Output files are formatted as follows：
