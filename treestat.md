@@ -11,10 +11,10 @@ use `--help` param to view detailed help information.
 
 Input files should be formatted as follows:
 
-`<src><sep><dst><sep>`
+`<src><sep><dst>`
 
-where `<src>` and `<dst>` are integers of type `uint32_t`, representing the end nodes of an  edge. `<sep>`is the separator, which could only be _comma_.  
-Note that  Plato treats every input graph as undirected by default. For a directed graph, please ensure both <A, B> and <B, A> appear in the input file if they exist. Edges that appear more than once will only take the latest one.
+where `<src>` and `<dst>` are integers of type `uint32_t`, representing the end nodes of an edge. `<sep>`is the separator, which could only be _comma_.
+Note that Plato treats every input graph as undirected by default. For a directed graph, please ensure both <A, B> and <B, A> appear in the input file if they exist. Edges that appear more than once will only take the latest one.
 
 Input example (Following numbers are synthetic and are for demonstration purpose only.)：
 
@@ -25,7 +25,7 @@ Input example (Following numbers are synthetic and are for demonstration purpose
 ```
 
 ### Output Format
-if stat equals 'width,depth', Input files should be formatted as follows:
+if stat equals 'width,depth', Output files will be formatted as follows:
 `<width>,<depth>`,
 `<width>` is tree's width
 `<depth>` is tree's depth
