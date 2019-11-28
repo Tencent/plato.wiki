@@ -1,6 +1,6 @@
 ## Introduction
 
-Node2vec is an algorithm proposed by [Aditya Grover published in KDD2016](https://cs.stanford.edu/~jure/pubs/node2vec-kdd16.pdf), which is an algorithm framework for learning the feature representation of network nodes.The algorithm proposes a biased random walk process to obtain different neighbor nodes. By using two strategies, depth-first search (DFS) and width-first search (BFS), the random walk generates a set of neighbors of the nodes.
+Node2vec is an algorithm proposed by [Aditya Grover published in KDD2016](https://cs.stanford.edu/~jure/pubs/node2vec-kdd16.pdf), which is an algorithm framework for learning the feature representation of network nodes. The algorithm proposes a biased random walk process to obtain different neighbor nodes. By using two strategies, depth-first search (DFS) and width-first search (BFS), the random walk generates a set of neighbors of the nodes.
 
 
 ## Parameters
@@ -10,8 +10,7 @@ use `--help` param to view detailed help information.
 ### Input Format
 Input files should be formatted as follows:
 
-Each line of the input file requires the following format: `<src><sep><dst>` or `<src><sep><dst><sep><weight>`, which represents the head and tail of an edge, `<src>` and `<dst>` is the id number of `uint32_t`，`weight` of type `float` is the weight of the edge.
-`<sep>` is the delimiter, should be commas.
+Each line of the input file requires the following format: `<src>,<dst>` or `<src>,<dst>,<weight>`, which represents the head and tail of an edge, `<src>` and `<dst>` is the id number of `uint32_t`，`weight` of type `float` is the weight of the edge.
 
 Input example (Following numbers are synthetic and are for demonstration purpose only.)：
 ```
