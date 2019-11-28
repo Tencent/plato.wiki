@@ -1,6 +1,6 @@
 ## Introduction
 
-N degree, which is the size of the set of nodes that a node can reach through n-hop in the network. When n = 1, the first degree of a node is the out degree of the node. For example: A simple network consists of 4 nodes (A, B, C, D) and 3 edges (AB, BC, CD). At this time, node A can reach B through 1-hop, that is, A's 1 degree = 1; 2-hop can reach two nodes of B / C, that is, A's 1 degree = 2; 3-hop can reach three nodes of B / C / D, that is, 3 of A Degree = 3.
+N degree, which is the size of the set of nodes that a node can reach through n-hop in the network. When n = 1, the first degree of a node is the out degree of the node. For example: A simple network consists of 4 nodes (A, B, C, D) and 3 edges (AB, BC, CD). At this time, node A can reach B through 1-hop, that is, A's 1 degree = 1; 2-hop can reach two nodes of B / C, that is, A's 2 degree = 2; 3-hop can reach three nodes of B / C / D, that is, A’s 3 Degree = 3.
 
 ## Parameters
 
