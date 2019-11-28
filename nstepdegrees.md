@@ -12,7 +12,7 @@ Input files should be formatted as follows:
 `<src>,<dst>`
 
 where `<src>` and `<dst>` are integers of type `uint32_t`, representing the end nodes of an edge. 
-Note that  Plato treats every input graph as undirected by default. For a directed graph, please ensure both <A, B> and <B, A> appear in the input file if they exist. Edges that appear more than once will only take the latest one.
+Note that Plato treats every input graph as undirected by default. For a directed graph, please ensure both <A, B> and <B, A> appear in the input file if they exist. Edges that appear more than once will only take the latest one.
 The node ID needs to be **a continuous value encoded from 0**. If the number of nodes is N, the range of node ID is [0, N).
 
 Input example (Following numbers are synthetic and are for demonstration purpose only.)：
