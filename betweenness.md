@@ -3,8 +3,9 @@
 Betweenness is a kind of centrality measurement which is based on the shortest path between the vertices in a connected graph. As we know, for a connected graph, there exists at least one shortest path between every pair of vertices. The shortest path, for unweighted graphs, is the path passes through minimum number of edges. And for weighted graphs, it's the summation of weights on the path is minimized. By counting the number of these shortest paths that pass through the vertex, we can get the betweenness centrality. The Wikipedia page is here. (https://en.wikipedia.org/wiki/Betweenness_centrality )
 
 ## Parameters
+
 | Parameter Name               | Description                                                        | Comments |
-| ----------------- | --------------------------------------------------------------- |
+| ----------------- | --------------------------------------------------------------- | --------------- |
 | --input           | Path to input data            | Support HDFS.     |
 | --output          | Path to output data            | Output data contains two columns, namely _node id_ and _betweenness value_.     |
 | --is_directed     | Input network is directed or undirected  | Default value is _false_, meaning _undirected_.     |
