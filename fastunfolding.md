@@ -1,7 +1,16 @@
 ## Introduction
 
 Fast Unfolding is a community detection algorithm that is based on modularity optimization.  Modularity ( https://en.wikipedia.org/wiki/Modularity) is the degree to which a network's clusters may be separated or combined. It measures the quality of a community detection algorithm. The bigger modularity is, the better community structure will be. Fast Unfolding is a community detection algorithm that greedily maximizes the modularity of input graph by iteratively assigning nodes to different clusters. 
+
 （Paper：Fast unfolding of communities in large networks - https://arxiv.org/abs/0803.0476 ）
+
+![image](https://user-images.githubusercontent.com/6092236/71401958-6cacb900-2666-11ea-904d-b31ee79cbff5.png)
+
+![image](https://user-images.githubusercontent.com/6092236/71401980-7c2c0200-2666-11ea-8520-71414098e289.png)
+
+Total `delat Q` can be get be adding `delat Q_add` and `delat Q_remove`.
+
+![image](https://user-images.githubusercontent.com/6092236/71401985-82ba7980-2666-11ea-893c-4f40a7022deb.png)
 
 
 ## Parameters
